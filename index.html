@@ -21,16 +21,10 @@
                 // Documentation for client options:
                 // https://github.com/Studio-42/elFinder/wiki/Client-configuration-options
                 defaultOpts: {
-                    url: "php/connector.minimal.php", // or connector.maximal.php : connector URL (REQUIRED)
+                    url: "php/connector.php", // connector URL (REQUIRED)
                     width: "100%",
                     height: "100%",
                     themes: {
-                        default: {
-                            name: "default",
-                            cssurls: "css/theme.css",
-                            author: "elFinder Project",
-                            license: "3-clauses BSD",
-                        },
                         "nord-dark": "css/nord-dark.json",
                     },
                     theme: "nord-dark",
@@ -97,13 +91,8 @@
                             ],
                         },
                     },
-                    // bootCalback calls at before elFinder boot up
+                    // bootCallback calls before elFinder boots up
                     bootCallback: function (fm, extraObj) {
-                        /* any bind functions etc. */
-                        fm.bind("init", function () {
-                            // any your code
-                        });
-                        // for example set document.title dynamically.
                         var title = document.title;
                         fm.bind("open", function () {
                             var path = "",
@@ -141,10 +130,6 @@
                 height: 100%;
             }
 
-            /* Fix table box-sizing: padding-box causes width:100% + padding to overflow */
-            .elfinder-cwd table {
-                box-sizing: border-box !important;
-            }
         </style>
     </head>
     <body>

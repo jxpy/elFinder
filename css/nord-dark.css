@@ -293,3 +293,8 @@ div.elfinder-cwd-wrapper-list tr.ui-state-default td span {
     background-color: #262532;
     color: #d7dae3;
 }
+
+/* Prevent table padding from causing horizontal overflow */
+.elfinder-cwd table {
+    box-sizing: border-box !important;
+}

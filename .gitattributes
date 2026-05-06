@@ -1,0 +1,2 @@
+# Always keep our version of these files when merging upstream
+index.html merge=ours
